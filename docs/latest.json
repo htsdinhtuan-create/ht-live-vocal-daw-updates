@@ -1,9 +1,1 @@
-{
-  "schema": 1,
-  "version": "1.3.7.89",
-  "installerUrl": "https://github.com/htsdinhtuan-create/ht-live-vocal-daw-updates/releases/download/v1.3.7.89/HT-Live-Vocal-DAW-Setup.exe",
-  "sha256": "DAN_SHA256_CUA_FILE_SETUP_VAO_DAY_64_KY_TU_THUONG",
-  "sizeBytes": 0,
-  "notes": "Cap nhat phien ban 1.3.7.89",
-  "mandatory": false
-}
+{"version":"1.3.7.89","installerUrl":"https://github.com/htsdinhtuan-create/ht-live-vocal-daw-updates/releases/download/v1.3.7.89/HT-Live-Vocal-DAW-Setup.exe","sha256":"a8d8ce20c191cbb189cd93bd5b2227663d3319a46eb3fe4bda126ad5f3986663","sizeBytes":63625255,"notes":"Giao diện mới\r\nTính năng mới","mandatory":false}
